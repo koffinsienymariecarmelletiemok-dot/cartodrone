@@ -1,6 +1,7 @@
 /* ===== VARIABLES : charte graphique ===== */
 :root {
   --font-color: #506618;
+  --font-pied: #186620;
 }
 
 @font-face {
@@ -13,7 +14,7 @@
 
 @font-face {
   font-family: 'Fraunces';
-  src: url('../fonts/static2/Fraunces-Variable.ttf') format('truetype');
+  src: url('../fonts/Fraunces-Variable.ttf') format('truetype');
   font-weight: 300 900;
   font-display: swap;
   font-style: normal;
@@ -25,11 +26,11 @@
   padding: 0;
   margin: 0;
   box-sizing: border-box;
- 
+
 }
 
 body {
-  font-family:"Inter",sans-serif;
+  font-family: "Inter", sans-serif;
 
 }
 
@@ -41,7 +42,7 @@ header {
   padding: 15px 40px;
   background: var(--font-color);
   position: relative;
- 
+
 }
 
 .navBar {
@@ -63,20 +64,17 @@ header {
   font-size: 12px;
   position: relative;
   border-radius: 20px;
-  font-weight:normal;
-
+  font-weight: normal;
 }
 
 .navLinks a.actif {
   background-color: #FFCC00;
-
 }
 
 .navLinks a:hover {
   background-color: #FFCC00;
   color: #fff;
   border: 1px solid #FFF;
-
 }
 
 .boutonNav {
@@ -90,17 +88,18 @@ header {
   transition: 0.3s;
   box-shadow: 0 10px 25px rgb(92, 99, 0, 0.35);
   display: none;
-
 }
 
 .boutonNav:hover {
   transform: scale(1.08) rotate(8deg);
 }
-.logo{
-  height:20px;
-  width:20px;
+
+.logo {
+  height: 30px;
+  width: 30px;
 
 }
+
 
 
 
@@ -117,6 +116,62 @@ header {
 
 
 /* ===== PIED DE PAGE ===== */
+.footer {
+  background: var(--font-pied);
+  display: flex;
+  justify-content: space-between;
+
+}
+
+.pied-page {
+  display: flex;
+  gap: 40px;
+  padding: 12px 80px;
+  margin: 10px;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin: 0 auto;
+  flex: 1;
+}
+
+.footer ul li {
+  list-style: none;
+
+}
+
+.footer li a {
+  color: #fff;
+  font-family: "Inter";
+  font-size: 10px;
+  font-weight: 200;
+  line-height: 24px;
+  text-decoration: none;
+}
+
+.footer li a:hover {
+  text-decoration: underline;
+}
+
+.footer p {
+  font-family: "Fraunces";
+  font-size: 15px;
+  font-weight: 900;
+  line-height: 24px;
+  color: #fff;
+}
+
+.bas-pied {
+  background: var(--font-color);
+  text-align: center;
+  padding: 20px;
+}
+
+.bas-pied p {
+  font-family: "Inter";
+  font-size: 10px;
+  font-weight: 300;
+  color: #fff;
+}
 
 
 /* ===== RESPONSIVE ===== */
@@ -151,5 +206,13 @@ header {
 
   .navLinks.active {
     display: flex;
+    flex-direction: column;
+  }
+
+  /* ===== PIED DE PAGE ===== */
+  .pied-page {
+    flex-direction: row;
+    gap: 20px;
+    padding: 12px 30px;
   }
 }

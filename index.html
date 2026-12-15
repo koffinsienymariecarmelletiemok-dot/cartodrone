@@ -1,20 +1,24 @@
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="CartoDrone : cartographie par drone d'une parcelle, fosse pédologique, analyses du sol et outil de recommandation de cultures.">
+  <meta name="description"
+    content="CartoDrone : cartographie par drone d'une parcelle, fosse pédologique, analyses du sol et outil de recommandation de cultures.">
   <title>Accueil — CartoDrone</title>
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css">
 </head>
+
 <body>
   <header>
     <a href="index.html"><img src="images/logo.jpg" alt="logo de la page" class="logo"></a>
     <nav aria-label="Menu principal" class="navBar">
-          
+
       <ul id="menu" class="navLinks">
-        <li><a href="index.html" aria-current="page" class="actif"><i class="fa-duotone fa-solid fa-house"></i> Accueil</a></li>
+        <li><a href="index.html" aria-current="page" class="actif"><i class="fa-duotone fa-solid fa-house"></i>
+            Accueil</a></li>
         <li><a href="pages/cartographie.html"><i class="fa-duotone fa-solid fa-globe"></i> Cartographie</a></li>
         <li><a href="pages/fosse.html"><i class="fa-solid fa-layer-group"></i></i> Fosse pédologique</a></li>
         <li><a href="pages/analyses.html"><i class="fa-solid fa-microscope"></i> Analyses du sol</a></li>
@@ -22,8 +26,8 @@
         <li><a href="pages/a-propos.html"><i class="fa-solid fa-user"></i> À propos</a></li>
         <li><a href="pages/contact.html"><i class="fa-duotone fa-solid fa-envelope"></i> Contact</a></li>
       </ul>
-       <button id="menuBtn" class="boutonNav"> 
-        <i class="fa-duotone fa-solid fa-bars-staggered"></i>
+      <button class="boutonNav" aria-label="Ouvrir le menu">
+        <i id="menuBtn" class="fa-duotone fa-solid fa-bars-staggered"></i>
       </button>
     </nav>
   </header>
@@ -34,8 +38,42 @@
   </main>
 
   <footer>
-    <p>CartoDrone · Brief 3 · Décembre 2026 · Tiemoko koffi marie carmelle</p>
+    <section class="footer">
+      <div class="pied-page">
+        <div class="mail">
+          <p>E-mail</p>
+          <ul>
+            <li><a href="mailto:koffimarie997@gmail.com">koffimarie997@gmail.com</a></li>
+          </ul>
+        </div>
+        <div class="sommaire">
+          <p>Sommaire</p>
+          <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="pages/cartographie.html">Cartographie</a></li>
+            <li><a href="pages/fosse.html">Fosse pédologique</a></li>
+            <li><a href="pages/analyses.html">Analyses du sol</a></li>
+          </ul>
+        </div>
+        <div class="detail">
+          <p>Plus</p>
+          <ul>
+            <li><a href="pages/recommandation.html">Recommandation</a></li>
+            <li><a href="pages/a-propos.html">À propos</a></li>
+            <li><a href="pages/contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <section>
+      <div class="bas-pied">
+        <p>CartoDrone · Brief 3 · Décembre 2026 · Tiemoko koffi marie carmelle</p>
+      </div>
+      
+    </section>
+    
   </footer>
   <script src="js/script.js"></script>
 </body>
+
 </html>
