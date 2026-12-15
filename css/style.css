@@ -1,29 +1,113 @@
-/* =========================================================
-   CartoDrone — feuille de style (À ÉCRIRE)
-   Une seule feuille pour toutes les pages.
-
-   Règle du brief : aucun framework ni bibliothèque CSS
-   (pas de Bootstrap, Tailwind, Bulma…).
-
-   Conseils :
-   - partez de VOTRE maquette : couleurs, polices, espacements ;
-   - déclarez votre charte graphique en variables dans :root
-     (--couleur-principale, --police-titres…) et réutilisez-les ;
-   - écrivez d'abord pour le téléphone (mobile first), puis ajoutez
-     vos points de rupture dans la section RESPONSIVE
-     avec @media (min-width: …) ;
-   - respectez « réduire les animations » (prefers-reduced-motion) ;
-   - les classes ajoutées par le JavaScript (.ouvert, .actif…)
-     sont listées ici, en commentaire, pour s'y retrouver.
-   ========================================================= */
-
 /* ===== VARIABLES : charte graphique ===== */
+:root {
+  --font-color: #506618;
+}
+
+@font-face {
+  font-family: 'Inter';
+  src: url('../fonts/Inter-Variable.ttf') format('truetype');
+  font-weight: 300 900;
+  font-display: swap;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Fraunces';
+  src: url('../fonts/static2/Fraunces-Variable.ttf') format('truetype');
+  font-weight: 300 900;
+  font-display: swap;
+  font-style: normal;
+}
 
 
 /* ===== BASE ===== */
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+ 
+}
 
+body {
+  font-family:"Inter",sans-serif;
+
+}
 
 /* ===== EN-TÊTE ET MENU ===== */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background: var(--font-color);
+  position: relative;
+ 
+}
+
+.navBar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navLinks {
+  list-style: none;
+  display: flex;
+  gap: 10px;
+}
+
+.navLinks a {
+  text-decoration: none;
+  color: #000;
+  padding: 5px 5px;
+  font-size: 12px;
+  position: relative;
+  border-radius: 20px;
+  font-weight:normal;
+
+}
+
+.navLinks a.actif {
+  background-color: #FFCC00;
+
+}
+
+.navLinks a:hover {
+  background-color: #FFCC00;
+  color: #fff;
+  border: 1px solid #FFF;
+
+}
+
+.boutonNav {
+  width: 30px;
+  height: 30px;
+  border: none;
+  border-radius: 18px;
+  background: #FFCC00;
+  cursor: pointer;
+  font-size: 22px;
+  transition: 0.3s;
+  box-shadow: 0 10px 25px rgb(92, 99, 0, 0.35);
+  display: none;
+
+}
+
+.boutonNav:hover {
+  transform: scale(1.08) rotate(8deg);
+}
+.logo{
+  height:20px;
+  width:20px;
+
+}
+
+
+
+
+
+
+
 
 
 /* ===== CONTENU ===== */
@@ -36,3 +120,36 @@
 
 
 /* ===== RESPONSIVE ===== */
+
+@media (max-width: 900px) {
+
+  /* ===== header ===== */
+  .navLinks {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    background: #fff;
+    position: absolute;
+    top: 60px;
+    left: 0;
+  }
+
+  .navLinks li {
+    text-align: center;
+  }
+
+  .navLinks a:hover {
+    background-color: #FFCC00;
+    color: #fff;
+    border: 1px solid #FFF;
+
+  }
+
+  .boutonNav {
+    display: block;
+  }
+
+  .navLinks.active {
+    display: flex;
+  }
+}

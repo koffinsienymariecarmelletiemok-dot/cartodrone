@@ -3,25 +3,29 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <!-- TODO : adaptez cette description (150 caractères environ) à votre contenu -->
   <meta name="description" content="Contactez l'auteur du projet CartoDrone pour une question ou une demande de conseil.">
   <title>Contact — CartoDrone</title>
   <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css">
   <script src="../js/script.js" defer></script>
 </head>
 <body>
   <header>
-    <a href="../index.html">CartoDrone</a>
-    <nav aria-label="Menu principal">
-      <ul>
-        <li><a href="../index.html">Accueil</a></li>
-        <li><a href="cartographie.html">Cartographie</a></li>
-        <li><a href="fosse.html">Fosse pédologique</a></li>
-        <li><a href="analyses.html">Analyses du sol</a></li>
-        <li><a href="recommandation.html">Recommandation</a></li>
-        <li><a href="a-propos.html">À propos</a></li>
-        <li><a href="contact.html" aria-current="page">Contact</a></li>
+    <a href="index.html"><img src="../images/logo.jpg" alt="logo de la page" class="logo"></a>
+    <nav aria-label="Menu principal" class="navBar">
+          
+      <ul id="menu" class="navLinks">
+        <li><a href="../index.html"><i class="fa-duotone fa-solid fa-house"></i> Accueil</a></li>
+        <li><a href="cartographie.html"><i class="fa-duotone fa-solid fa-globe"></i> Cartographie</a></li>
+        <li><a href="fosse.html"><i class="fa-solid fa-layer-group"></i></i> Fosse pédologique</a></li>
+        <li><a href="analyses.html"><i class="fa-solid fa-microscope"></i> Analyses du sol</a></li>
+        <li><a href="recommandation.html"><i class="fa-solid fa-note-sticky"></i> Recommandation</a></li>
+        <li><a href="a-propos.html"><i class="fa-solid fa-user"></i> À propos</a></li>
+        <li><a href="contact.html" aria-current="page" class="actif"><i class="fa-duotone fa-solid fa-envelope"></i> Contact</a></li>
       </ul>
+       <button id="menuBtn" class="boutonNav"> 
+        <i class="fa-duotone fa-solid fa-bars-staggered"></i>
+      </button>
     </nav>
   </header>
 
