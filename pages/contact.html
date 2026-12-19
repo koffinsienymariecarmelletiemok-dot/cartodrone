@@ -18,30 +18,115 @@
     <nav aria-label="Menu principal" class="navBar">
 
       <ul id="menu" class="navLinks">
-        <li><a href="../index.html"><i class="fa-duotone fa-solid fa-house"></i> Accueil</a></li>
-        <li><a href="cartographie.html"><i class="fa-duotone fa-solid fa-globe"></i> Cartographie</a></li>
-        <li><a href="fosse.html"><i class="fa-solid fa-layer-group"></i></i> Fosse pédologique</a></li>
+        <li><a href="../index.html"><i class=" fa-solid fa-house"></i> Accueil</a></li>
+        <li><a href="cartographie.html"><i class=" fa-solid fa-globe"></i> Cartographie</a></li>
+        <li><a href="fosse.html"><i class="fa-solid fa-layer-group"></i> Fosse pédologique</a></li>
         <li><a href="analyses.html"><i class="fa-solid fa-microscope"></i> Analyses du sol</a></li>
         <li><a href="recommandation.html"><i class="fa-solid fa-note-sticky"></i> Recommandation</a></li>
         <li><a href="a-propos.html"><i class="fa-solid fa-user"></i> À propos</a></li>
-        <li><a href="contact.html" aria-current="page" class="actif"><i class="fa-duotone fa-solid fa-envelope"></i>
+        <li><a href="contact.html" aria-current="page" class="actif"><i class=" fa-solid fa-envelope"></i>
             Contact</a></li>
       </ul>
       <button class="boutonNav" aria-label="Ouvrir le menu">
-        <i id="menuBtn" class="fa-duotone fa-solid fa-bars-staggered"></i>
+        <i id="menuBtn" class=" fa-solid fa-bars-staggered"></i>
       </button>
     </nav>
   </header>
 
   <main>
-    <h1>Contact</h1>
+    <section class="intro">
+      <h1>NOS CONTACT</h1>
+    </section>
+    
+    <section class="main">
+      <h2>Une question sur le terrain ou l'analyse ?</h2>
+      <p>
+        Décrivez votre besoin : ce formulaire aide à mieux comprendre<br>
+        votre demande avant de vous répondre.
+      </p>
+    </section>
+    <section class="main-forms">
+      <form action="#" method="post">
+        <div class="forms">
+          <div class="form-group">
+            <input type="text" required autocomplete="off" class="input" id="prenom">
+            <label class="form-label" for="prenom">Prénom <small>(obligatoire)</small></label>
+          </div>
+          <div class="form-group"><input type="text" required autocomplete="off" class="input" id="nom">
+            <label class="form-label" for="nom">Nom <small>(obligatoire)</small></label>
+          </div>
+          <div class="form-group">
+            <input type="email" required autocomplete="off" class="input" id="email">
+            <label class="form-label" for="mail">Email <small>(obligatoire)</small></label>
+          </div>
+          <div class="form-group">
+            <input type="tel" required autocomplete="off" class="input" id="tel">
+            <label class="form-label" for="phone">Télephone <small>(obligatoire)</small></label>
+          </div>
+          <div class="form-group">
+            <label for="demande" class="demande">Type de demande<small>(obligatoire)</small>
+              <select name="type">
+                <option value="">choisir…</option>
+                <option>Information sur la cartographie</option>
+                <option>Lecture d'une fosse pédologique</option>
+                <option>Interpertation d'une analyse</option>
+                <option>Autre</option>
+              </select></label>
+          </div>
+          <div class="form-group"><input type="number" required autocomplete="off" class="input" id="surface">
+            <label class="form-label" for="surface">Surface<small>(obligatoire)</small></label>
+          </div>
+          <fieldset class="form-culture">
+            <legend>Culture concernée<small>(obligatoire)</small></legend>
+            <div>
+              <input type="radio" name="culture" id="maïs" value="maïs">
+              <label for="maïs">Maïs</label>
+            </div>
+            <div>
+              <input type="radio" name="culture" id="manioc" value="manioc">
+              <label for="manioc">Manioc</label>
+            </div>
+            <div>
+              <input type="radio" name="culture" id="cacao" value="cacao">
+              <label for="cacao">Cacao</label>
+            </div>
+            <div>
+              <input type="radio" name="culture" id="autre" value="riz">
+              <label for="maïs">Riz</label>
+            </div>
+            <div>
+              <input type="radio" name="culture" id="autre" value="autre">
+              <label for="maïs">Autres</label>
+            </div>
+          </fieldset>
+          <div class="form-message">
+            <label for="message">Votre message</label>
+            <textarea type="text" id="message" name="message"></textarea>
+          </div>
+          <div class="form-accord">
+            <input type="checkbox" name="check" id="check">
+            <label for="check">J’accepte que mes informations servent uniquement<br>
+              à répondre à ma demande.</label>
+          </div>
+          <button type="submit">
+            Envoyer ma demande
+          </button>
 
-    <!-- TODO :
-      Formulaire de contact amélioré : en plus du nom, de l'e-mail et du message,
-      ajoutez des champs utiles aux visiteurs (profil, objet de la demande,
-      culture concernée…). Chaque champ a son <label>. La validation et les
-      messages sont gérés en JavaScript (section FORMULAIRE DE CONTACT de js/script.js).
-    -->
+        </div>
+      </form>
+      <aside class="form-consigne">
+        <p>consigne</p>
+        <ul>
+          <li>Indiquez la culture et la surface si votre , <br> question porte sur parcelle.</li>
+          <li>Joignez les valeurs de votre analyse dans<br> le message , en précisant la méthode(pH eau <br> ou pH HCI).
+          </li>
+          <li>Pour une fertilisation, faites valider le résultat par un technicien..</li>
+        </ul>
+      </aside>
+
+
+    </section>
+
   </main>
 
   <footer>
@@ -76,7 +161,7 @@
       <div class="bas-pied">
         <p>CartoDrone · Brief 3 · Décembre 2026 · Tiemoko koffi marie carmelle</p>
       </div>
-      
+
     </section>
 </body>
 
