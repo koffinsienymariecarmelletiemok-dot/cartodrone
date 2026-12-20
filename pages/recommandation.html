@@ -4,9 +4,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <!-- TODO : adaptez cette description (150 caractères environ) à votre contenu -->
   <meta name="description"
-    content="Choisissez une culture : l'outil indique si elle peut réussir sur ce sol et quelles quantités d'éléments ajouter.">
+    content="Choisissez une culture et décrivez votre sol : l'outil indique si la culture peut réussir et quels apports prévoir en azote, phosphore et potassium.">
   <title>Recommandation — CartoDrone</title>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css">
   <link rel="stylesheet" href="../css/style.css">
@@ -18,11 +17,10 @@
   <header>
     <a href="../index.html"><img src="../images/logo.jpg" alt="logo de la page" class="logo"></a>
     <nav aria-label="Menu principal" class="navBar">
-
       <ul id="menu" class="navLinks">
         <li><a href="../index.html"><i class="fa-duotone fa-solid fa-house"></i> Accueil</a></li>
         <li><a href="cartographie.html"><i class="fa-duotone fa-solid fa-globe"></i> Cartographie</a></li>
-        <li><a href="fosse.html"><i class="fa-solid fa-layer-group"></i></i> Fosse pédologique</a></li>
+        <li><a href="fosse.html"><i class="fa-solid fa-layer-group"></i> Fosse pédologique</a></li>
         <li><a href="analyses.html"><i class="fa-solid fa-microscope"></i> Analyses du sol</a></li>
         <li><a href="recommandation.html" aria-current="page" class="actif"><i class="fa-solid fa-note-sticky"></i>
             Recommandation</a></li>
@@ -36,15 +34,92 @@
   </header>
 
   <main>
-    <h1>Outil de recommandation de cultures</h1>
+    
+    <section class="bandeau-recommandation">
+      <h1>Cette culture peut-elle réussir sur ce sol?</h1>
+    </section>
 
-    <!-- TODO :
-      L'utilisateur choisit une culture. La page lui indique :
-      - si la culture peut réussir ou non dans les conditions actuelles du sol ;
-      - les quantités de chaque élément à ajouter (par hectare et pour la parcelle).
-      Les données sont dans js/donnees.js (chargé avant script.js, voir le <head>),
-      la logique dans js/script.js, section OUTIL DE RECOMMANDATION.
-    -->
+    <p class="texte-introduction">
+      Choisissez une culture et décrivez votre sol. L'outil indique si la culture peut réussir en l'état et ce qu'il
+      faut apporter.
+    </p>
+
+    <section class="disposition-formulaire-resultats">
+     
+      <form id="formulaireSol" class="formulaire-sol" novalidate>
+        <h2>Votre sol</h2>
+
+        <div class="champ-formulaire champ-pleine-largeur">
+          <label for="culture">Culture</label>
+          <select id="culture" name="culture" required>
+            <option value="">Choisir une culture</option>
+          </select>
+        </div>
+
+        <div class="champ-formulaire champ-pleine-largeur">
+          <label for="ph">pH eau</label>
+          <input id="ph" name="ph" type="number" step="0.1" min="3" max="10" inputmode="decimal" required>
+        </div>
+
+        <div class="champ-formulaire">
+          <label for="sable">Sable (%)</label>
+          <input id="sable" name="sable" type="number" min="0" max="100" step="1" inputmode="numeric" required>
+        </div>
+        <div class="champ-formulaire">
+          <label for="argile">Argile (%)</label>
+          <input id="argile" name="argile" type="number" min="0" max="100" step="1" inputmode="numeric" required>
+        </div>
+
+        <div class="champ-formulaire">
+          <label for="azote">Azote (kg N/ha)</label>
+          <input id="azote" name="azote" type="number" min="0" step="1" inputmode="decimal" required>
+        </div>
+        <div class="champ-formulaire">
+          <label for="phosphore">Phosphore (kg P₂O₅/ha)</label>
+          <input id="phosphore" name="phosphore" type="number" min="0" step="1" inputmode="decimal" required>
+        </div>
+
+        <div class="champ-formulaire">
+          <label for="potassium">Potassium (kg K₂O/ha)</label>
+          <input id="potassium" name="potassium" type="number" min="0" step="1" inputmode="decimal" required>
+        </div>
+        <div class="champ-formulaire">
+          <label for="matiereOrganique">Matière organique (%)</label>
+          <input id="matiereOrganique" name="matiereOrganique" type="number" min="0" step="0.1" inputmode="decimal"
+            required>
+        </div>
+
+        <div class="champ-formulaire">
+          <label for="surface">Surface (ha)</label>
+          <input id="surface" name="surface" type="number" min="0.01" step="0.01" value="1" inputmode="decimal"
+            required>
+        </div>
+
+        <p id="messageErreur" class="message-erreur" role="alert" hidden></p>
+
+        <button type="submit" class="bouton-tester">Tester</button>
+      </form>
+
+  
+      <aside class="colonne-resultats" aria-live="polite">
+        <article class="carte-resultat" id="carteVerdict">
+          <span class="pastille-statut" id="pastilleVerdict">Verdict</span>
+          <div id="texteVerdict">
+            <p>Indiquez la culture et la surface si votre question porte sur une parcelle.</p>
+            <p>Joignez les valeurs de votre analyse de sol, en précisant la méthode : pH eau ou pH KCl.</p>
+            <p>Pour une fertilisation, faites valider le résultat par un technicien.</p>
+          </div>
+        </article>
+
+        <article class="carte-resultat" id="carteApports">
+          <span class="pastille-statut" id="pastilleApports">Bonne pratique</span>
+          <div id="texteApports">
+            <p>Pour la majorité des cultures, le pH eau idéal se situe entre 6,2 et 6,8.</p>
+            <p>Plus un sol est argileux, plus son taux de matière organique doit être élevé.</p>
+          </div>
+        </article>
+      </aside>
+    </section>
   </main>
 
   <footer>
@@ -79,7 +154,6 @@
       <div class="bas-pied">
         <p>CartoDrone · Brief 3 · Décembre 2026 · Tiemoko koffi marie carmelle</p>
       </div>
-      
     </section>
   </footer>
 </body>

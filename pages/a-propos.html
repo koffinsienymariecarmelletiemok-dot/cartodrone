@@ -4,11 +4,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <!-- TODO : adaptez cette description (150 caractères environ) à votre contenu -->
-  <meta name="description" content="Le projet CartoDrone : contexte, auteur, partenaires, sources et crédits.">
+  <meta name="description"
+    content="Découvrez le parcours et l'équipe derrière CartoDrone, un projet de cartographie des sols par drone.">
   <title>À propos — CartoDrone</title>
-  <link rel="stylesheet" href="../css/style.css">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css">
+  <link rel="stylesheet" href="../css/style.css">
   <script src="../js/script.js" defer></script>
 </head>
 
@@ -16,11 +16,10 @@
   <header>
     <a href="../index.html"><img src="../images/logo.jpg" alt="logo de la page" class="logo"></a>
     <nav aria-label="Menu principal" class="navBar">
-
       <ul id="menu" class="navLinks">
         <li><a href="../index.html"><i class="fa-duotone fa-solid fa-house"></i> Accueil</a></li>
         <li><a href="cartographie.html"><i class="fa-duotone fa-solid fa-globe"></i> Cartographie</a></li>
-        <li><a href="fosse.html"><i class="fa-solid fa-layer-group"></i></i> Fosse pédologique</a></li>
+        <li><a href="fosse.html"><i class="fa-solid fa-layer-group"></i> Fosse pédologique</a></li>
         <li><a href="analyses.html"><i class="fa-solid fa-microscope"></i> Analyses du sol</a></li>
         <li><a href="recommandation.html"><i class="fa-solid fa-note-sticky"></i> Recommandation</a></li>
         <li><a href="a-propos.html" aria-current="page" class="actif"><i class="fa-solid fa-user"></i> À propos</a></li>
@@ -33,17 +32,62 @@
   </header>
 
   <main>
-    <h1>À propos</h1>
 
-    <!-- TODO :
-      Présentez-vous, le contexte du projet (formation, cours de pédologie),
-      les partenaires du terrain, les sources de vos données et les crédits
-      des images et des vidéos.
-    -->
+    <section class="banniere-apropos">
+      <div class="banniere-bord-dechire">
+        <h1 class="banniere-titre">Comment nous connaître</h1>
+
+        <img class="banniere-photo-groupe" src="../images/groupe.jpeg" alt="Groupe de personnes réunies sur le terrain">
+        <img class="banniere-portrait" src="../images/carmelle.jpeg" alt="Portrait de Marie Carmelle Tiemoko">
+
+        <div class="banniere-boutons">
+          <a class="bouton-jaune" href="#parcours">Mon parcours</a>
+          <a class="bouton-jaune" href="#equipe">Mon équipe</a>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="section-parcours" id="parcours">
+      <h2 class="titre-section">Mon parcours</h2>
+
+      <ol class="parcours-chronologie">
+        <li class="etape">
+          <img class="etape-image" src="../images/etude.jpg" alt="Carnet et documents d'étude posés sur un bureau">
+          <span class="etape-numero">1</span>
+        </li>
+        <li class="etape">
+          <img class="etape-image" src="../images/entrep.jpg"
+            alt="Illustration d'une personne entourée d'icônes représentant ses forces">
+          <span class="etape-numero">2</span>
+        </li>
+        <li class="etape">
+          <img class="etape-image" src="../images/agrithec.jpg" alt="Opératrice de drone au-dessus d'un champ cultivé">
+          <span class="etape-numero">3</span>
+        </li>
+      </ol>
+    </section>
+
+
+    <section class="section-equipe" id="equipe">
+      <h2 class="titre-section">Mon équipe</h2>
+
+      <div class="equipe-cadre">
+        <img class="equipe-photo" src="../images/img2.jpeg" alt="Membres de l'équipe creusant une fosse pédologique"
+          loading="lazy">
+        <img class="equipe-photo" src="../images/img1.jpeg" alt="Équipe observant un profil de sol" loading="lazy">
+        <img class="equipe-photo" src="../images/moi.jpeg" alt="Équipe au travail dans une fosse sur le terrain"
+          loading="lazy">
+        <img class="equipe-photo" src="../images/im3.jpeg" alt="Prélèvement d'échantillons de sol par l'équipe"
+          loading="lazy">
+        <img class="equipe-photo" src="../images/Img.jpeg" alt="Équipe réunie autour d'une fosse pédologique"
+          loading="lazy">
+      </div>
+    </section>
   </main>
 
   <footer>
-     <section class="footer">
+    <section class="footer">
       <div class="pied-page">
         <div class="mail">
           <p>E-mail</p>
@@ -74,9 +118,7 @@
       <div class="bas-pied">
         <p>CartoDrone · Brief 3 · Décembre 2026 · Tiemoko koffi marie carmelle</p>
       </div>
-      
     </section>
-    
   </footer>
 </body>
 

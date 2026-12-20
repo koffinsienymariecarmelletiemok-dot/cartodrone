@@ -4,12 +4,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <!-- TODO : adaptez cette description (150 caractères environ) à votre contenu -->
   <meta name="description"
-    content="Résultats et interprétation des analyses physico-chimiques du sol de la parcelle : pH, azote, phosphore, potassium, matière organique.">
+    content="Comment prélever, faire analyser et interpréter un sol : où, comment, quelles méthodes et quels seuils.">
   <title>Analyses du sol — CartoDrone</title>
-  <link rel="stylesheet" href="../css/style.css">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css">
+  <link rel="stylesheet" href="../css/style.css">
+  <script src="../js/donnees.js" defer></script>
   <script src="../js/script.js" defer></script>
 </head>
 
@@ -17,13 +17,11 @@
   <header>
     <a href="../index.html"><img src="../images/logo.jpg" alt="logo de la page" class="logo"></a>
     <nav aria-label="Menu principal" class="navBar">
-
       <ul id="menu" class="navLinks">
         <li><a href="../index.html"><i class="fa-duotone fa-solid fa-house"></i> Accueil</a></li>
         <li><a href="cartographie.html"><i class="fa-duotone fa-solid fa-globe"></i> Cartographie</a></li>
-        <li><a href="fosse.html"><i class="fa-solid fa-layer-group"></i></i> Fosse pédologique</a></li>
-        <li><a href="analyses.html" aria-current="page" class="actif"><i class="fa-solid fa-microscope"></i> Analyses du
-            sol</a></li>
+        <li><a href="fosse.html"><i class="fa-solid fa-layer-group"></i> Fosse pédologique</a></li>
+        <li><a href="analyses.html" aria-current="page" class="actif"><i class="fa-solid fa-microscope"></i> Analyses du sol</a></li>
         <li><a href="recommandation.html"><i class="fa-solid fa-note-sticky"></i> Recommandation</a></li>
         <li><a href="a-propos.html"><i class="fa-solid fa-user"></i> À propos</a></li>
         <li><a href="contact.html"><i class="fa-duotone fa-solid fa-envelope"></i> Contact</a></li>
@@ -35,18 +33,90 @@
   </header>
 
   <main>
-    <h1>Analyses du sol</h1>
+    <section class="intro">
+      <h1>Analyses du sol</h1>
+    </section>
 
-    <!-- TODO :
-      Présentez les analyses physico-chimiques de vos échantillons (pH, azote,
-      phosphore, potassium, matière organique…) : méthode, résultats, interprétation.
-      Ajoutez au moins un lien vers une ressource web fiable.
-      Ces résultats sont aussi ceux de analyseSol dans js/donnees.js.
-    -->
+    <section class="main page-analyses">
+
+  <h2>Où prélever</h2>
+  <p>
+    On prélève sur une parcelle qui se ressemble partout : même pente, même couleur de terre,
+    même culture avant. Le mieux est de le faire en saison sèche, avant les semis, et pas juste
+    après avoir mis de l'engrais. Il faut éviter les bords du champ, les chemins, les tas de fumier
+    et les endroits où il y a eu un feu, car la terre y est différente du reste.
+  </p>
+
+  <h2>Comment prélever</h2>
+  <p>
+    Un seul trou ne suffit pas, il pourrait tomber sur un endroit qui n'est pas représentatif.
+    On fait donc un mélange de plusieurs prélèvements :
+  </p>
+  <ol>
+    <li>Marcher en zigzag dans la parcelle et prendre 10 à 15 points.</li>
+    <li>À chaque point, enlever les feuilles et creuser jusqu'à 20 cm.</li>
+    <li>Tout mettre dans un seau propre et bien mélanger.</li>
+    <li>Garder environ 500 g dans un sac, avec une étiquette : parcelle, date, profondeur, culture prévue.</li>
+  </ol>
+
+  <h2>Où faire analyser</h2>
+  <p>
+    Il faut apporter l'échantillon à un laboratoire de sol : un institut de recherche agricole
+    comme le CNRA, une école d'agronomie comme l'INP-HB, ou un laboratoire privé. On demande
+    quels paramètres sont mesurés et avec quelle méthode, parce que deux méthodes différentes
+    peuvent donner deux valeurs différentes.
+  </p>
+
+  <h2>Ce que le laboratoire mesure</h2>
+  <table class="tableau-analyses">
+    <tr><th>Paramètre</th><th>À quoi ça sert</th><th>Méthode courante</th></tr>
+    <tr><td>pH eau</td><td>Savoir si le sol est acide</td><td>Sol mélangé à de l'eau, pH-mètre</td></tr>
+    <tr><td>Matière organique</td><td>Savoir si le sol est riche en humus</td><td>Walkley-Black</td></tr>
+    <tr><td>Azote</td><td>Mesurer la réserve en azote</td><td>Kjeldahl</td></tr>
+    <tr><td>Phosphore</td><td>Mesurer le phosphore utilisable</td><td>Bray I</td></tr>
+    <tr><td>Potassium</td><td>Mesurer le potassium utilisable</td><td>Acétate d'ammonium</td></tr>
+    <tr><td>Texture</td><td>Connaître la part de sable, limon et argile</td><td>Pipette ou densimètre</td></tr>
+  </table>
+
+  <h2>Comment lire les résultats</h2>
+  <p>
+    Pour le pH, un sol en dessous de 5,5 est trop acide, entre 5,5 et 6 c'est moyen, et entre
+    6 et 7 c'est bon. Pour la matière organique, moins de 1 % est faible, entre 1 et 2 % est moyen,
+    et plus de 2 % est bon. Ces chiffres sont des repères : ils changent un peu selon la culture
+    et selon la source. Il faut surtout comparer les résultats avec ce que demande la culture
+    choisie, c'est ce que fait la page Recommandation.
+  </p>
+
+  <h2>Notre exemple</h2>
+  <p>
+    Nous n'avons pas encore fait d'analyse nous-mêmes. Nous avons donc pris des données déjà
+    publiées pour un sol de la région, et voici comment on les lit.
+  </p>
+
+  <table class="tableau-analyses">
+    <tr><th>Paramètre</th><th>Valeur</th><th>Ce que ça veut dire</th></tr>
+    <tr><td>pH eau</td><td>6,0</td><td>Un peu acide, mais ça convient au maïs, à l'igname et au manioc.</td></tr>
+    <tr><td>Matière organique</td><td>0,6 %</td><td>Très faible, c'est le point faible de ce sol.</td></tr>
+    <tr><td>Azote</td><td>350 kg N/ha</td><td>Valeur élevée, sans doute la réserve totale.</td></tr>
+    <tr><td>Phosphore</td><td>553,3 kg P₂O₅/ha</td><td>Valeur élevée, à confirmer avec le phosphore utilisable.</td></tr>
+    <tr><td>Potassium</td><td>1 624,7 kg K₂O/ha</td><td>Valeur élevée, à confirmer avec le potassium utilisable.</td></tr>
+  </table>
+
+  <p class="note-reference">
+    Ces valeurs viennent de sources publiées (ferralsol, ferme de l'INP-HB à Yamoussoukro,
+    0-20 cm). Ce ne sont pas nos mesures. Nous les remplacerons quand nous aurons analysé
+    nos propres échantillons.
+  </p>
+
+  <h2>Pour en savoir plus</h2>
+  <p>
+    <a href="https://www.fao.org/soils-portal/" target="_blank" rel="noopener">Portail des sols de la FAO</a>
+  </p>
+</section>
   </main>
 
   <footer>
-   <section class="footer">
+    <section class="footer">
       <div class="pied-page">
         <div class="mail">
           <p>E-mail</p>
@@ -77,7 +147,6 @@
       <div class="bas-pied">
         <p>CartoDrone · Brief 3 · Décembre 2026 · Tiemoko koffi marie carmelle</p>
       </div>
-      
     </section>
   </footer>
 </body>

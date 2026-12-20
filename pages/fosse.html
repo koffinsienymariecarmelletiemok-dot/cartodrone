@@ -4,23 +4,23 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <!-- TODO : adaptez cette description (150 caractères environ) à votre contenu -->
   <meta name="description"
-    content="Réaliser une fosse pédologique et lire les horizons du sol : méthode, observations et photos de terrain.">
+    content="Lire un sol de haut en bas : les horizons d'une fosse pédologique, comment ouvrir une fosse et comment observer texture, couleur et eau.">
   <title>Fosse pédologique — CartoDrone</title>
-  <link rel="stylesheet" href="../css/style.css">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css">
+  <link rel="stylesheet" href="../css/style.css">
+  <script src="../js/donnees.js" defer></script>
   <script src="../js/script.js" defer></script>
 </head>
 
 <body>
   <header>
     <a href="../index.html"><img src="../images/logo.jpg" alt="logo de la page" class="logo"></a>
-    <nav aria-label="Menu principal">
+    <nav aria-label="Menu principal" class="navBar">
       <ul id="menu" class="navLinks">
         <li><a href="../index.html"><i class="fa-duotone fa-solid fa-house"></i> Accueil</a></li>
         <li><a href="cartographie.html"><i class="fa-duotone fa-solid fa-globe"></i> Cartographie</a></li>
-        <li><a href="fosse.html" aria-current="page" class="actif"><i class="fa-solid fa-layer-group"></i></i> Fosse
+        <li><a href="fosse.html" aria-current="page" class="actif"><i class="fa-solid fa-layer-group"></i> Fosse
             pédologique</a></li>
         <li><a href="analyses.html"><i class="fa-solid fa-microscope"></i> Analyses du sol</a></li>
         <li><a href="recommandation.html"><i class="fa-solid fa-note-sticky"></i> Recommandation</a></li>
@@ -31,20 +31,137 @@
         <i id="menuBtn" class="fa-duotone fa-solid fa-bars-staggered"></i>
       </button>
     </nav>
-
-
-
   </header>
 
   <main>
-    <h1>La fosse pédologique</h1>
+    <div class="fosse">
+      <div class="fo-page">
 
-    <!-- TODO :
-      Expliquez comment réaliser une fosse pédologique et décrivez les horizons
-      observés (profondeur, couleur, texture, structure, racines), avec vos photos,
-      votre capsule vidéo et au moins un lien vers une ressource web fiable.
-      Le détail complet va dans docs/rapport-fosse.md.
-    -->
+        <h1>Lire un sol de haut en bas</h1>
+        <p class="fo-intro">
+          Un sol se construit en couches, appelées horizons. Chacune raconte un processus : la litière
+          qui se décompose, l'argile qui descend, la roche qui se désagrège. Cliquez sur une couche de la photo.
+        </p>
+
+
+        <section class="fo-coupe" aria-label="Horizons du sol">
+          <div>
+            <div class="fo-photo">
+              <img src="../images/fos.jpg" alt="Coupe de sol montrant six couches ">
+              <div id="fo-bandes-clic"></div>
+            </div>
+          </div>
+
+          <article class="fo-fiche">
+            <p class="fo-prof" id="fo-prof"></p>
+            <h2 id="fo-nom"></h2>
+            <p id="fo-desc"></p>
+            <ul id="fo-liste"></ul>
+            <div class="fo-agri"><b>Pour l'agriculture</b><span id="fo-agri"></span></div>
+
+          </article>
+        </section>
+
+        <section class="fo-duo">
+          <article class="fo-carte">
+            <h3>Ouvrir la fosse</h3>
+            <div class="fo-pas"><span>1</span>
+              <div>
+                <h4>Choisir le lieu</h4>
+                <p>Une zone représentative de la parcelle, loin des chemins et des bords.</p>
+              </div>
+            </div>
+            <div class="fo-pas"><span>2</span>
+              <div>
+                <h4>Creuser et dégager la face</h4>
+                <p>Creuser une fosse assez large, puis garder une face propre et verticale.</p>
+              </div>
+            </div>
+            <div class="fo-pas"><span>3</span>
+              <div>
+                <h4>Observer et prélever</h4>
+                <p>Couleur, texture, racines et structure se lisent couche par couche.</p>
+              </div>
+            </div>
+          </article>
+          <div class="fo-video">
+            <video controls width="100%">
+              <source src="../videos/foss.mp4" type="video/webm" />
+              <b>Observer les horizons</b>
+
+          </div>
+        </section>
+
+        <h2 class="fo-titre2">Lire le sol dans la fosse, avant d'envoyer un échantillon</h2>
+        <section class="fo-lecture">
+          <p>
+            Une analyse de laboratoire ne remplace pas l'observation de terrain. Les horizons, leur couleur
+            et leur structure disent déjà beaucoup avant le premier échantillon.
+          </p>
+          <div>
+            <div class="fo-pas"><span>1</span>
+              <div>
+                <h4>Nommer chaque horizon</h4>
+                <p>Repérer les limites entre les couches et noter la profondeur de chacune.</p>
+              </div>
+            </div>
+            <div class="fo-pas"><span>2</span>
+              <div>
+                <h4>Mesurer sa profondeur</h4>
+                <p>Au ruban, du haut vers le bas, avec le même point de départ partout.</p>
+              </div>
+            </div>
+            <div class="fo-pas"><span>3</span>
+              <div>
+                <h4>Souffler et observer</h4>
+                <p>Noter les racines, les cailloux, les galeries d'animaux et les taches.</p>
+              </div>
+            </div>
+            <div class="fo-pas"><span>4</span>
+              <div>
+                <h4>Enregistrer et photographier</h4>
+                <p>Une photo avec un repère d'échelle, et une fiche par horizon.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="fo-trois">
+          <article class="fo-carte">
+            <p class="fo-sur">Texture au toucher</p>
+            <h3>Sable, limon ou argile</h3>
+            <ul>
+              <li><b>Sableux :</b> rêche, ne se tient pas en boule.</li>
+              <li><b>Limoneux :</b> doux comme de la farine.</li>
+              <li><b>Argileux :</b> collant, se roule en boudin.</li>
+            </ul>
+          </article>
+          <article class="fo-carte">
+            <p class="fo-sur">Couleur</p>
+            <h3>Ce que dit la couleur</h3>
+            <ul>
+              <li><b>Brun foncé ou noir :</b> riche en matière organique.</li>
+              <li><b>Rouge ou orange :</b> fer oxydé, sol souvent bien drainé.</li>
+              <li><b>Gris ou tacheté :</b> eau qui stagne.</li>
+            </ul>
+          </article>
+          <article class="fo-carte">
+            <p class="fo-sur">Test à l'eau</p>
+            <h3>Vitesse d'absorption</h3>
+            <ul>
+              <li>Une goutte absorbée vite : sol plutôt sableux.</li>
+              <li>Une goutte qui reste : sol plutôt argileux.</li>
+              <li>À comparer entre les horizons.</li>
+            </ul>
+          </article>
+        </section>
+
+        <p class="fo-source">
+          Description générale des horizons d'après les manuels de pédologie. Données à relier à vos sources (FAO,
+          CNRA).
+        </p>
+      </div>
+    </div>
   </main>
 
   <footer>
@@ -79,7 +196,6 @@
       <div class="bas-pied">
         <p>CartoDrone · Brief 3 · Décembre 2026 · Tiemoko koffi marie carmelle</p>
       </div>
-      
     </section>
   </footer>
 </body>
