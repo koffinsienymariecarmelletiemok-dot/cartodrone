@@ -17,24 +17,145 @@
     <nav aria-label="Menu principal" class="navBar">
 
       <ul id="menu" class="navLinks">
-        <li><a href="index.html" aria-current="page" class="actif"><i class="fa-duotone fa-solid fa-house"></i>
+        <li><a href="index.html" aria-current="page" class="actif"><i class="fa-solid fa-house"></i>
             Accueil</a></li>
-        <li><a href="pages/cartographie.html"><i class="fa-duotone fa-solid fa-globe"></i> Cartographie</a></li>
+        <li><a href="pages/cartographie.html"><i class=" fa-solid fa-globe"></i> Cartographie</a></li>
         <li><a href="pages/fosse.html"><i class="fa-solid fa-layer-group"></i></i> Fosse pédologique</a></li>
         <li><a href="pages/analyses.html"><i class="fa-solid fa-microscope"></i> Analyses du sol</a></li>
         <li><a href="pages/recommandation.html"><i class="fa-solid fa-note-sticky"></i> Recommandation</a></li>
         <li><a href="pages/a-propos.html"><i class="fa-solid fa-user"></i> À propos</a></li>
-        <li><a href="pages/contact.html"><i class="fa-duotone fa-solid fa-envelope"></i> Contact</a></li>
+        <li><a href="pages/contact.html"><i class=" fa-solid fa-envelope"></i> Contact</a></li>
       </ul>
       <button class="boutonNav" aria-label="Ouvrir le menu">
-        <i id="menuBtn" class="fa-duotone fa-solid fa-bars-staggered"></i>
+        <i id="menuBtn" class="fa-solid fa-bars-staggered"></i>
       </button>
     </nav>
   </header>
 
   <main>
-    <h1>CartoDrone</h1>
+    <section class="main-accueil">
+      <div class="text-acceuil">
+        <h1>Comprendre le<br> sol sous nos pieds</h1>
+        <p>Relever une parcelle au GPS et au drone, ouvrir
+          une fosse, lire une analyse de sol, puis choisir
+          la culture qui s'y plaira.Tout le parcours tient
+          dans ce site, avec des capsules vidéo.</p>
+        <div class="action">
+          <a href="#parcours" aria-current="location" class="btn1">
+            Commencer le parcours</a>
+          <a href="pages/recommandation.html" class="btn2">Tester l’outil</a>
+        </div>
 
+      </div>
+    </section>
+    <section class="main-text" id="parcours">
+      <div class="mots">
+        <h2>À quoi sert ce site ?</h2>
+        <p>C'est un outil pédagogique qui montrera comment on relève une parcelle au drone et
+          au GPS, comment on lit un sol dans une fosse et comment analyser, puis
+          comment tout cela aboutit à un choix de culture.</p>
+      </div>
+      <article class="bloc-mots">
+        <div class="case1">
+          <h3>Pour les futurs élèves</h3>
+          <strong> Apprendre le métier pas à pas</strong>
+          <p>
+            Planifier un vol de drone, creuser une fosse, décrire
+            les horizons et interpréter une analyse. Chaque partie
+            s'appuie sur des capsules vidéo tournées par nos soins.
+          </p>
+        </div>
+        <div class="case2">
+          <h3>Pour les agriculteurs</h3>
+          <strong>Savoir si une culture peut réussir</strong>
+
+          <p>
+            Choisissez une culture et décrivez votre sol.
+            L'outil indique si la culture peut réussir en l'état et quels
+            apports prévoir en azote, phosphore et potassium.
+          </p>
+        </div>
+        <div class="case3">
+          <h3>Pour tous</h3>
+          <strong>Lire un sol sans se perdre</strong>
+
+          <p>
+            Des repères clairs : pH, matière organique, capacité d'échange, horizons.
+            Chacun se compare à une plage de référence, avec des explications.
+          </p>
+        </div>
+      </article>
+    </section>
+
+    </section>
+    <section class="main-explore">
+      <div class="titre-explore">
+        <h2>Explorer</h2>
+        <p>
+          Choisissez votre point de départ.</p>
+      </div>
+      <article class="explore-bloc">
+        <div class="explore-bloc1">
+          <figure class="explore-media">
+            <img src="images/cartographie.png" class="explore-img">
+            <span class="explore-num">01</span>
+            <figcaption>GPS et Drone</figcaption>
+          </figure>
+          <div class="explore-texte">
+            <h3>Cartographie</h3>
+            <p>
+              Relever une parcelle, la survoler
+              et lire la carte qui en sort.</p>
+            <a href="pages/cartographie.html"> <strong>Ouvrir la cartographie →</strong></a>
+          </div>
+
+        </div>
+        <div class="explore-bloc2">
+          <figure class="explore-media">
+            <img src="images/cartographie.png" class="explore-img">
+            <span class="explore-num">02</span>
+            <figcaption>Profil du sol</figcaption>
+          </figure>
+          <div class="explore-texte">
+            <h3>Fosse pédologique</h3>
+            <p>
+              Creuser, décrire les horizons
+              et comprendre ce qu'ils disent.
+            </p>
+            <a href="pages/fosse.html"><strong>Ouvrir la Fosse →</strong></a>
+          </div>
+        </div>
+        <div class="explore-bloc3">
+          <figure class="explore-media">
+            <img src="images/cartographie.png" class="explore-img">
+            <span class="explore-num">03</span>
+            <figcaption>Chiffre du sol</figcaption>
+          </figure>
+          <div class="explore-texte">
+            <h3>Analyse du sol</h3>
+            <p>
+              Lire le pH, la matière organique, le
+              C/N et la capacité d'échange.</p>
+            <a href="pages/analyses.html"><strong>Lire une analyse →</strong> </a>
+          </div>
+        </div>
+        <div class="explore-bloc4">
+          <figure class="explore-media">
+            <img src="images/cartographie.png" class="explore-img">
+            <span class="explore-num">04</span>
+            <figcaption>En savoir plus</figcaption>
+          </figure>
+          <div class="explore-texte">
+            <h3>Recommandation</h3>
+            <p>
+              Savoir si une culture peut réussir
+              et ce qu'il faut apporter.</p>
+            <a href="pages/recommandation.html"><strong>Testez un culture →</strong> </a>
+          </div>
+        </div>
+      </article>
+
+    </section>
   </main>
 
   <footer>
@@ -69,9 +190,9 @@
       <div class="bas-pied">
         <p>CartoDrone · Brief 3 · Décembre 2026 · Tiemoko koffi marie carmelle</p>
       </div>
-      
+
     </section>
-    
+
   </footer>
   <script src="js/script.js"></script>
 </body>
